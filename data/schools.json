@@ -1,1 +1,10 @@
-{}
+{
+  "bailey": {
+    "name": "Bailey",
+    "typeLabel": "JUNIOR HIGH",
+    "colors": { "primary": "#BC142C", "secondary": "#1C1C1C", "accent": "#BC142C" },
+    "logo": "logos/bailey.png",
+    "mirrorLogo": false,
+    "aliases": []
+  }
+}
