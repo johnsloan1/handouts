@@ -2,9 +2,24 @@
   "bailey": {
     "name": "Bailey",
     "typeLabel": "JUNIOR HIGH",
-    "colors": { "primary": "#BC142C", "secondary": "#1C1C1C", "accent": "#BC142C" },
+    "colors": {
+      "primary": "#BC142C",
+      "secondary": "#1C1C1C",
+      "accent": "#BC142C"
+    },
     "logo": "logos/bailey.png",
     "mirrorLogo": false,
+    "aliases": []
+  },
+  "marine creek": {
+    "name": "Marine Creek",
+    "colors": {
+      "primary": "#A2AAAE",
+      "secondary": "#24405A",
+      "accent": "#24405A"
+    },
+    "logo": "logos/marine-creek.png",
+    "mirrorLogo": true,
     "aliases": []
   }
 }
